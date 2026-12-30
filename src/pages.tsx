@@ -12,6 +12,7 @@ export { BookingConfirmed } from './pages/BookingConfirmed';
 export { EnterpriseAIAutomation } from './pages/EnterpriseAIAutomation';
 export { EnterpriseAIAssistants } from './pages/EnterpriseAIAssistants';
 export { EnterpriseWorkflowIntegration } from './pages/EnterpriseWorkflowIntegration';
+export { PolicyPage } from './pages/PolicyPage';
 
 function ServicesSection() {
   return (
@@ -70,6 +71,19 @@ function ProcessSection() {
   );
 }
 
+function PricingSection() {
+  const tiers = [
+    { title: 'AI Discovery & Strategy Audit', amount: '₹10,000 / $120', term: 'One-time' },
+    { title: 'Custom AI Workflow / Automation Setup', amount: '₹25,000 / $300', term: 'Project-based; varies by scope and tools' },
+    { title: 'Ongoing AI Consulting / Software Subscription', amount: '₹40,000 / $480', term: 'Per month; custom quote based on usage and support' },
+  ];
+  return <section id="pricing" tabIndex={-1} className="section container anchor-target pricing-section">
+    <SectionHeading eyebrow="ENGAGEMENT & PRICING" title="A clear starting point for every engagement." description="Final pricing depends on each client's specific problem, scope, and the third-party AI tools/APIs required. Below are typical starting ranges—not fixed quotes." />
+    <div className="pricing-grid">{tiers.map((tier, index) => <article className="pricing-tier" key={tier.title}><span className="index-number">0{index + 1} / STARTING RANGE</span><h3>{tier.title}</h3><p className="pricing-amount">{tier.amount}</p><p className="pricing-term">{tier.term}</p></article>)}</div>
+    <p className="pricing-delivery">Remote-only consulting and delivery via Google Meet. <Link to="/pricing-policy">Read our Pricing &amp; Service Policy<ArrowUpRight size={14}/></Link></p>
+  </section>;
+}
+
 function FlagshipSection() {
   return (
     <section id="pipelines" tabIndex={-1} className="section container anchor-target">
@@ -94,7 +108,9 @@ function FlagshipSection() {
                   ))}
                 </div>
                 <p className="flagship-result"><Check size={15} />{solution.result}</p>
-                <CallButton className="text-booking">Discuss this system</CallButton>
+                {solution.slug === 'custom-pipeline' ? (
+                  <Link className="text-booking custom-pipeline-cta" to="/#contact">Discuss your custom pipeline<ArrowUpRight size={16} /></Link>
+                ) : <CallButton className="text-booking">Discuss this system</CallButton>}
               </div>
               <div className={`workflow-map workflow-${index}`} aria-label={`${solution.name} workflow`}>
                 <div className="workflow-map-header">
@@ -179,10 +195,10 @@ function AboutSection() {
         <Reveal className="about-copy">
           <h2>Good systems start<br />with understanding<br /><span className="gradient-text">your business.</span></h2>
           <p>
-            Flowtivo AI is an enterprise AI automation agency partnering with organizations to turn fragmented workflows and manual bottlenecks into resilient, observable AI systems.
+            Flowtivo AI is an AI Consulting &amp; Internal Business Operations Automation Agency. We work remotely via Google Meet to help businesses improve internal workflows with practical AI systems.
           </p>
           <p>
-            We start by analyzing how your departments operate today. Then we integrate with your existing infrastructure, build around your approved data repositories, and implement strict human approval checkpoints.
+            We start by analyzing how your teams operate today. Then we integrate with your existing infrastructure, build around your approved data repositories, and implement human approval checkpoints.
           </p>
           <p>
             From initial discovery and scoped paid pilots to enterprise-wide deployment and ongoing SLA optimization, our focus remains clear: delivering measurable operational efficiency while keeping people in control.
@@ -243,6 +259,7 @@ export function Home() {
       <Hero />
       <ToolStack />
       <ServicesSection />
+      <PricingSection />
       <ProcessSection />
       <FlagshipSection />
       <EnterpriseTrust />

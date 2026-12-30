@@ -1,20 +1,25 @@
 {
   "/": {
-    "title": "Enterprise AI Automation Agency & Consulting | Flowtivo AI",
-    "description": "Flowtivo AI delivers custom AI automation, internal knowledge assistants, and enterprise workflow integrations for large organizations. Built around existing systems with human-in-the-loop control."
+    "title": "AI Automation Agency & Consulting | Flowtivo AI",
+    "description": "Flowtivo AI is a remote AI consulting and internal business operations automation agency. Get strategy, custom AI workflows, and ongoing consulting delivered via Google Meet."
   },
   "/enterprise-ai-automation": {
     "title": "Enterprise AI Automation & Process Engineering | Flowtivo AI",
-    "description": "Custom enterprise AI workflow automation. Reduce repetitive manual operations, connect legacy systems, and maintain reliable human approvals across departments."
+    "description": "Custom AI workflow automation for internal business operations. Reduce repetitive manual work, connect business tools, and keep people in control of important actions."
   },
   "/enterprise-ai-assistants": {
     "title": "Enterprise Internal AI Assistants & Knowledge Systems | Flowtivo AI",
-    "description": "Source-grounded internal AI assistants for enterprise teams. Private document retrieval, role-based access controls, and verifiable citations."
+    "description": "Internal AI assistants grounded in approved business documents, with source citations and access controls tailored to your team's workflows."
   },
   "/enterprise-workflow-integration": {
     "title": "Enterprise Workflow Integration & AI Orchestration | Flowtivo AI",
-    "description": "Connect enterprise applications, eliminate cross-departmental friction, and build observable AI workflows with automated exception handling."
+    "description": "Connect business applications and reduce manual handoffs with custom AI workflows, exception handling, and human approval steps."
   },
+  "/terms": { "title": "Terms & Conditions | Flowtivo AI", "description": "Read Flowtivo AI's terms for remote AI consulting and automation services, including project scope, billing, warranty, intellectual property, and dispute resolution." },
+  "/refund-policy": { "title": "Refund & Cancellation Policy | Flowtivo AI", "description": "Review Flowtivo AI's case-by-case cancellation and refund process, written cure period, and approved refund timelines." },
+  "/pricing-policy": { "title": "Pricing & Service Policy | Flowtivo AI", "description": "Learn how Flowtivo AI quotes consulting and automation projects, handles taxes and currency conversion, and delivers services remotely." },
+  "/privacy-policy": { "title": "Privacy Policy | Flowtivo AI", "description": "Learn what inquiry, project, and billing data Flowtivo AI collects and how client data is isolated and protected." },
+  "/contact": { "title": "Contact Flowtivo AI | Remote AI Consulting", "description": "Contact Flowtivo AI for remote AI consulting and internal business operations automation. Email or WhatsApp the team in Bhimavaram, Andhra Pradesh." },
   "/booking-confirmed": {
     "title": "Consultation Confirmed | Flowtivo AI",
     "description": "Your enterprise AI discovery session is scheduled. Review your meeting agenda, discovery topics, and preparation details.",

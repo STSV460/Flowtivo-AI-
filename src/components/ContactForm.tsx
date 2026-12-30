@@ -109,21 +109,6 @@ export function ContactForm() {
         dedup_id: `${formData.email}_${Date.now()}`,
       });
 
-      // Forward directly to webhook
-      try {
-        fetch('https://jey.ije.mybluehost.me/webhook/c3e348d2-c233-4d71-b076-b3c57529c961', {
-          method: 'POST',
-          mode: 'no-cors',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            ...payload,
-            submittedAt: new Date().toISOString(),
-            source: 'Flowtivo AI Website Form',
-          }),
-        }).catch(() => {});
-      } catch {
-        // Safe fallback
-      }
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Could not send your enquiry. Please try again or email us.');
     } finally {

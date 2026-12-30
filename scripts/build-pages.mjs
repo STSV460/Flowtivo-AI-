@@ -28,11 +28,13 @@ try {
       '@graph':[
         {
           '@type':'Organization', '@id':organization, name:site.name, url:`${origin}/`,
-          description:'Enterprise AI automation agency providing custom AI assistants, workflow integration, and process automation for large enterprises and global organizations.',
+          legalName:'Flowtivo AI (Sole Proprietorship)',
+          description:'Remote AI consulting and internal business operations automation agency providing strategy, custom workflows, and ongoing consulting via Google Meet.',
+          founder:{ '@type':'Person', name:'SRISAILAPU VENKATA LAKSHMI' },
           slogan:brand.tagline,
           logo:{ '@type':'ImageObject', url:absolute('/flowtivo-mark.png'), width:1295, height:1214 },
           email,
-          contactPoint:{ '@type':'ContactPoint', email, contactType:'sales', url:`${origin}/#contact`, availableLanguage:'English' },
+          contactPoint:{ '@type':'ContactPoint', email, telephone:'+91-79813-56005', contactType:'sales', url:`${origin}/contact`, availableLanguage:'English' },
           hasOfferCatalog:{
             '@type':'OfferCatalog', name:'AI automation and consulting services',
             itemListElement:services.map((service,index)=>({

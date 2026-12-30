@@ -118,6 +118,19 @@ export const solutions = [
     tags: ['Contextual triage', 'Structured briefing', 'Seamless human handoff'],
     workflow: ['Inbound request', 'Knowledge context lookup', 'Multi-attribute qualification', 'Structured briefing to specialist'],
   },
+  {
+    slug: 'custom-pipeline',
+    icon: 'workflow',
+    label: 'TAILORED ARCHITECTURE',
+    title: 'Custom Pipelines, Built Around Your Problem',
+    name: 'Custom Pipelines, Built Around Your Problem',
+    short: 'A purpose-built pipeline for your workflows, tools, and goals.',
+    problem: 'Every business operates differently.',
+    solution: "Every business operates differently. If your bottleneck doesn't fit our three flagship systems, we design, engineer, and deploy a custom AI pipeline tailored to your exact workflows, tools, and operational goals.",
+    result: 'Custom architecture scoped to your exact requirements, approved before we build.',
+    tags: ['Problem-first scoping', 'Existing stack integration', 'Human-in-the-loop'],
+    workflow: ['Your operational problem & goals', 'Custom architecture & tool selection', 'Build, testing & approval gates', 'Deployment & team handover'],
+  },
 ];
 
 export const departments = [

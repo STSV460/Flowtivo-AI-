@@ -29,7 +29,6 @@
     "/about": "about",
     "/team": "about",
     "/projects": "pipelines",
-    "/contact": "contact",
     "/metrics": "impact",
     "/tools": "tools"
   }

@@ -1,0 +1,23 @@
+# Flowtivo AI
+
+> Flowtivo AI is a remote AI consulting and internal business operations automation agency operating from Bhimavaram, Andhra Pradesh, India. Consulting, demos, training, and handovers are delivered remotely via Google Meet.
+
+## Services
+
+- [AI automation and consulting](https://flowtivoai.website/): AI discovery, strategy, internal assistants, business workflow automation, and ongoing consulting.
+- [AI workflow automation](https://flowtivoai.website/enterprise-ai-automation): Custom workflows for repetitive internal operations, with human approval steps.
+- [Internal AI assistants](https://flowtivoai.website/enterprise-ai-assistants): Assistants grounded in approved business documents and access controls.
+- [Workflow integration](https://flowtivoai.website/enterprise-workflow-integration): Connect business tools and route exceptions for review.
+- [Pricing and service policy](https://flowtivoai.website/pricing-policy): Starting ranges, quotes, currencies, and remote delivery terms.
+
+## Contact
+
+- [Contact Flowtivo AI](https://flowtivoai.website/contact)
+- Email: automation@flowtivoai.website
+- Phone / WhatsApp: +91 79813 56005
+
+## Policies
+
+- [Terms and Conditions](https://flowtivoai.website/terms)
+- [Refund and Cancellation Policy](https://flowtivoai.website/refund-policy)
+- [Privacy Policy](https://flowtivoai.website/privacy-policy)

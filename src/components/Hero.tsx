@@ -30,9 +30,9 @@ export function Hero() {
   return <section className="hero" aria-labelledby="hero-heading">
     <div className="container hero-layout">
       <Reveal immediate className="hero-copy">
-        <span className="eyebrow">FLOWTIVO AI · ENTERPRISE AI AUTOMATION</span>
+        <span className="eyebrow">FLOWTIVO AI · AI CONSULTING &amp; OPERATIONS AUTOMATION</span>
         <h1 id="hero-heading">Less busywork.<br/>More business.<br/><span className="gradient-text">Powered by AI.</span></h1>
-        <p>Custom AI automation, internal assistants, and resilient workflow integration for enterprise operations. Engineered around your existing systems with human-in-the-loop control.</p>
+        <p>AI consulting and internal business operations automation for growing teams. Remote-only engagements via Google Meet, shaped around your existing systems with human review built in.</p>
         <div className="hero-actions"><CallButton>Schedule an Enterprise Consultation</CallButton><Link className="button button-outline" to="/#services">Explore Enterprise Solutions<ArrowRight size={17}/></Link></div>
         <div className="hero-note"><ShieldCheck size={15}/><span>Department discovery · Scoped pilot validation · Human-in-the-loop governance</span></div>
       </Reveal>

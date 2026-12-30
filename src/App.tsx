@@ -10,6 +10,7 @@ import {
   EnterpriseAIAutomation,
   EnterpriseAIAssistants,
   EnterpriseWorkflowIntegration,
+  PolicyPage,
 } from './pages';
 import seo from './data/seo.json';
 import navigation from './data/navigation.json';
@@ -68,6 +69,11 @@ function Site() {
         <Route path="/enterprise-ai-assistants" element={<EnterpriseAIAssistants />} />
         <Route path="/enterprise-workflow-integration" element={<EnterpriseWorkflowIntegration />} />
         <Route path="/booking-confirmed" element={<BookingConfirmed />} />
+        <Route path="/terms" element={<PolicyPage page="terms" />} />
+        <Route path="/refund-policy" element={<PolicyPage page="refund-policy" />} />
+        <Route path="/pricing-policy" element={<PolicyPage page="pricing-policy" />} />
+        <Route path="/privacy-policy" element={<PolicyPage page="privacy-policy" />} />
+        <Route path="/contact" element={<PolicyPage page="contact" />} />
         <Route path="*" element={<LegacySection />} />
       </Routes>
     </main>

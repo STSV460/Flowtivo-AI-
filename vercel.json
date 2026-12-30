@@ -15,7 +15,6 @@
     { "source": "/about", "destination": "/#about", "statusCode": 301 },
     { "source": "/team", "destination": "/#about", "statusCode": 301 },
     { "source": "/projects", "destination": "/#pipelines", "statusCode": 301 },
-    { "source": "/contact", "destination": "/#contact", "statusCode": 301 },
     { "source": "/metrics", "destination": "/#impact", "statusCode": 301 },
     { "source": "/tools", "destination": "/#tools", "statusCode": 301 }
   ],

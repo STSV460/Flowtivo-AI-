@@ -2,6 +2,7 @@ node_modules/
 dist/
 /data/
 .env*
+testsprite.env.txt
 !.env.example
 *.tsbuildinfo
 *.log
@@ -11,3 +12,6 @@ coverage/
 .vercel/
 .netlify/
 strix_runs/
+
+# TestSprite failure artifacts
+.testsprite/

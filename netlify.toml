@@ -51,11 +51,6 @@
   status = 301
 
 [[redirects]]
-  from = "/contact"
-  to = "/#contact"
-  status = 301
-
-[[redirects]]
   from = "/metrics"
   to = "/#impact"
   status = 301
