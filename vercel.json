@@ -11,6 +11,7 @@
     { "source": "/services", "destination": "/#services", "statusCode": 301 },
     { "source": "/solutions", "destination": "/#solutions", "statusCode": 301 },
     { "source": "/process", "destination": "/#process", "statusCode": 301 },
+    { "source": "/refund", "destination": "/refund-policy", "statusCode": 301 },
     { "source": "/pipelines", "destination": "/#pipelines", "statusCode": 301 },
     { "source": "/about", "destination": "/#about", "statusCode": 301 },
     { "source": "/team", "destination": "/#about", "statusCode": 301 },
